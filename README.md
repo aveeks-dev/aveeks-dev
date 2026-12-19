@@ -1,6 +1,6 @@
-# Hi, I’m Aveeks
+# Hi, I’m Aveek
 
-[Portfolio](https://aveeks-dev.github.io/website/) · [Project index](https://aveeks-dev.github.io/website/#projects) · [Court Atlas](https://aveeks-dev.github.io/website/court-atlas/)
+[Portfolio](https://aveeks-dev.github.io/website/) · [Project index](https://aveeks-dev.github.io/website/#projects) · [Shot Signal](https://aveeks-dev.github.io/website/shot-signal/) · [Road Game](https://aveeks-dev.github.io/website/road-game/)
 
 ## About me
 
@@ -13,7 +13,8 @@ I build software that makes complicated behavior easier to explore. My projects 
 | [Burrow](https://github.com/aveeks-dev/burrow) | A relational database built in Rust, with B+tree storage and a write-ahead log. In the [WebAssembly demo](https://aveeks-dev.github.io/burrow/), trace SQL page reads or simulate a power loss during a commit. |
 | [Tandem](https://github.com/aveeks-dev/tandem) | A TypeScript CRDT for collaborative text editing. [Partition a simulated network](https://tandem-seven-gilt.vercel.app) and watch three replicas converge when it reconnects. |
 | [Termtrail](https://github.com/aveeks-dev/backpacker) | A University of Michigan course planner that generates conflict-free schedules and exports them to your calendar. [Try the planner](https://backpacker-ec1u.vercel.app). |
-| [Court Atlas](https://github.com/aveeks-dev/court-atlas) | A basketball shot lab with D3 density contours, possession replay, and zone efficiency using simulated data. [Explore the court](https://aveeks-dev.github.io/website/court-atlas/). |
+| [Shot Signal](https://github.com/aveeks-dev/shot-signal) | A basketball shot lab with D3 density contours, possession replay, and zone efficiency using simulated data. [Explore the court](https://aveeks-dev.github.io/website/shot-signal/). |
+| [Road Game](https://github.com/aveeks-dev/road-game) | An interactive sports travel planner that compares nearest-neighbor routing with an exact Held–Karp solution. [Plan a trip](https://aveeks-dev.github.io/website/road-game/). |
 
 ## More projects
 
