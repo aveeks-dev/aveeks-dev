@@ -18,4 +18,4 @@ I build software that makes complicated behavior easier to explore. My projects 
 
 ## More projects
 
-[Diamond Scout](https://github.com/aveeks-dev/diamondscout) · [Neural Net from Scratch](https://github.com/aveeks-dev/neural-net-from-scratch) · [SafeReach](https://github.com/aveeks-dev/safereach) · [Bulletly](https://github.com/aveeks-dev/Bulletly) · [Pathfinder](https://github.com/aveeks-dev/pathfinder)
+[Replay Review](https://aveeks-dev.github.io/website/replay-review/) · [Diamond Scout](https://github.com/aveeks-dev/diamondscout) · [Neural Net from Scratch](https://github.com/aveeks-dev/neural-net-from-scratch) · [SafeReach](https://github.com/aveeks-dev/safereach) · [Bulletly](https://github.com/aveeks-dev/Bulletly) · [Pathfinder](https://github.com/aveeks-dev/pathfinder)
