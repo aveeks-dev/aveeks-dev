@@ -4,7 +4,7 @@
 
 ## About me
 
-I build software that makes complicated behavior easier to explore. My projects span database internals, collaborative editing, course planning, and sports analytics. I work primarily with Rust, TypeScript, and Python.
+inprogress
 
 ## Featured projects
 
