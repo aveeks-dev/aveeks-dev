@@ -1,4 +1,4 @@
-<p align="center"><samp><a href="https://aveeks-dev.github.io/website/">portfolio</a>　/　<a href="https://aveeks-dev.github.io/website/#engineering">engineering notes</a>　/　<a href="https://aveeks-dev.github.io/website/#projects">all projects</a></samp></p>
+<p align="center"><samp><a href="https://aveeks-dev.github.io/website/">portfolio</a> / <a href="https://aveeks-dev.github.io/website/#engineering">engineering notes</a> / <a href="https://aveeks-dev.github.io/website/#projects">all projects</a></samp></p>
 
 ## Hey, I’m Aveek.
 
@@ -12,33 +12,33 @@ At **MHacks**, my team turned a pair of smart glasses into a lecture recorder. I
 
 [![Noted audio waveform with a selected segment](media/noted.svg)](https://aveeks-dev.github.io/website/noted/)
 
-**[Noted](https://github.com/Movenanter/Noted)** · <samp>React</samp>
+**[Noted](https://github.com/Movenanter/Noted)**<br><samp>React</samp>
 
-Search a lecture captured on Mentra Live glasses and ask questions about it.
+Search a lecture recorded on Mentra Live glasses.
 
-[Walkthrough](https://aveeks-dev.github.io/website/noted/) · [MHacks](https://devpost.com/software/noted-j96sqv)
+[Demo](https://aveeks-dev.github.io/website/noted/)<br>[MHacks](https://devpost.com/software/noted-j96sqv)
 
 </td>
 <td width="33%" valign="top">
 
 [![Burrow B+tree lookup highlighting one leaf](media/burrow.svg)](https://aveeks-dev.github.io/burrow/)
 
-**[Burrow](https://github.com/aveeks-dev/burrow)** · <samp>Rust</samp>
+**[Burrow](https://github.com/aveeks-dev/burrow)**<br><samp>Rust</samp>
 
-Run a SQL query, inspect the pages it reads, then cut power during a write.
+Cut power mid-write and see what survives.
 
-[Playground](https://aveeks-dev.github.io/burrow/) · [Notes](https://aveeks-dev.github.io/website/engineering/burrow/)
+[Run SQL](https://aveeks-dev.github.io/burrow/)<br>[Notes](https://aveeks-dev.github.io/website/engineering/burrow/)
 
 </td>
 <td width="33%" valign="top">
 
 [![Tandem edits moving between three replicas](media/tandem.svg)](https://tandem-seven-gilt.vercel.app/)
 
-**[Tandem](https://github.com/aveeks-dev/tandem)** · <samp>TypeScript</samp>
+**[Tandem](https://github.com/aveeks-dev/tandem)**<br><samp>TypeScript</samp>
 
-Split three editors across a broken network and watch them agree again.
+Edit offline and merge three copies of a document.
 
-[Simulator](https://tandem-seven-gilt.vercel.app/) · [Notes](https://aveeks-dev.github.io/website/engineering/tandem/)
+[Try it](https://tandem-seven-gilt.vercel.app/)<br>[Notes](https://aveeks-dev.github.io/website/engineering/tandem/)
 
 </td>
 </tr>
