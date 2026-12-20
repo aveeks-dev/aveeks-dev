@@ -10,7 +10,7 @@ I’m Aveek, a computer science student at the University of Michigan. I build d
 | :--- | :--- |
 | [![Burrow SQL playground with query controls and storage pages](media/burrow.png)](https://aveeks-dev.github.io/burrow/) | [![Tandem simulator showing three editor replicas and network controls](media/tandem.png)](https://tandem-seven-gilt.vercel.app/) |
 | A relational database built around B+trees and a write-ahead log. Run SQL, compare index and scan page reads, or cut power during a commit. | A collaborative text engine with a network you can partition. Edit across three replicas and watch them recover after dropped or reordered messages. |
-| [Open playground ↗](https://aveeks-dev.github.io/burrow/) · [Source code](https://github.com/aveeks-dev/burrow) | [Open simulator ↗](https://tandem-seven-gilt.vercel.app/) · [Source code](https://github.com/aveeks-dev/tandem) |
+| [Open playground ↗](https://aveeks-dev.github.io/burrow/) · [Source code](https://github.com/aveeks-dev/burrow) · [Case study](https://aveeks-dev.github.io/website/engineering/burrow/) | [Open simulator ↗](https://tandem-seven-gilt.vercel.app/) · [Source code](https://github.com/aveeks-dev/tandem) · [Case study](https://aveeks-dev.github.io/website/engineering/tandem/) |
 
 ## Applied projects
 
