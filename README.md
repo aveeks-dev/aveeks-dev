@@ -1,4 +1,4 @@
-<p align="center"><samp><a href="https://aveeks-dev.github.io/website/">portfolio</a> / <a href="https://aveeks-dev.github.io/website/#engineering">engineering notes</a> / <a href="https://aveeks-dev.github.io/website/#projects">all projects</a></samp></p>
+<p align="center"><samp><a href="https://aveeks-dev.github.io/website/">portfolio</a> / <a href="https://aveeks-dev.github.io/website/#engineering">notes</a> / <a href="https://aveeks-dev.github.io/website/#projects">projects</a></samp></p>
 
 ## Hey, I’m Aveek.
 
@@ -14,9 +14,9 @@ At **MHacks**, my team turned a pair of smart glasses into a lecture recorder. I
 
 **[Noted](https://github.com/Movenanter/Noted)**<br><samp>React</samp>
 
-Search a lecture recorded on Mentra Live glasses.
+Search lectures from Mentra Live glasses.
 
-[Demo](https://aveeks-dev.github.io/website/noted/)<br>[MHacks](https://devpost.com/software/noted-j96sqv)
+[Tour](https://aveeks-dev.github.io/website/noted/)<br>[MHacks](https://devpost.com/software/noted-j96sqv)
 
 </td>
 <td width="33%" valign="top">
