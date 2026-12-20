@@ -1,19 +1,51 @@
-[![Aveek Sarkar — Software engineering. Databases, distributed systems, and tools you can try.](media/header.png)](https://aveeks-dev.github.io/website/)
+<p align="center"><samp><a href="https://aveeks-dev.github.io/website/">portfolio</a>　/　<a href="https://aveeks-dev.github.io/website/#engineering">engineering notes</a>　/　<a href="https://aveeks-dev.github.io/website/#projects">all projects</a></samp></p>
 
-I’m Aveek, a computer science student at the University of Michigan. I build databases, collaborative software, and tools that make the behavior of those systems visible.
+## Hey, I’m Aveek.
 
-[Portfolio ↗](https://aveeks-dev.github.io/website/) · [Engineering notes ↗](https://aveeks-dev.github.io/website/#engineering) · [All projects ↗](https://aveeks-dev.github.io/website/#projects)
+I study computer science at the **University of Michigan**. I like building small versions of the tools I use every day. Writing a shared editor made me wonder what happens when two people go offline and delete the same word. Now I have a [simulator where you can try it](https://tandem-seven-gilt.vercel.app/).
 
-## Systems you can try
+At **MHacks**, my team turned a pair of smart glasses into a lecture recorder. I worked on the part you use after class, when you remember a phrase but have no idea when the professor said it.
 
-| **Burrow** · Rust / WebAssembly | **Tandem** · TypeScript / CRDT |
-| :--- | :--- |
-| [![Burrow SQL playground with query controls and storage pages](media/burrow.png)](https://aveeks-dev.github.io/burrow/) | [![Tandem simulator showing three editor replicas and network controls](media/tandem.png)](https://tandem-seven-gilt.vercel.app/) |
-| A relational database built around B+trees and a write-ahead log. Run SQL, compare index and scan page reads, or cut power during a commit. | A collaborative text engine with a network you can partition. Edit across three replicas and watch them recover after dropped or reordered messages. |
-| [Open playground ↗](https://aveeks-dev.github.io/burrow/) · [Source code](https://github.com/aveeks-dev/burrow) · [Case study](https://aveeks-dev.github.io/website/engineering/burrow/) | [Open simulator ↗](https://tandem-seven-gilt.vercel.app/) · [Source code](https://github.com/aveeks-dev/tandem) · [Case study](https://aveeks-dev.github.io/website/engineering/tandem/) |
+<table>
+<tr>
+<td width="33%" valign="top">
 
-## Applied projects
+[![Noted audio waveform with a selected segment](media/noted.svg)](https://aveeks-dev.github.io/website/noted/)
 
-- **Termtrail** generates conflict-free schedules for Michigan students and checks travel time between campuses. [Open planner ↗](https://backpacker-ec1u.vercel.app/) · [Source code](https://github.com/aveeks-dev/backpacker)
-- **Diamond Scout** ranks probable MLB starters for fantasy baseball decisions. In the demo, change the weights and see which simulated matchups flip. [Open matchup lab ↗](https://aveeks-dev.github.io/website/diamond-scout/) · [Source code](https://github.com/aveeks-dev/diamondscout)
-- **Replay Review** reconstructs basketball possessions from a feed with missing or contradictory events. [Open review tool ↗](https://aveeks-dev.github.io/website/replay-review/) · [Source code](https://github.com/aveeks-dev/replay-review)
+**[Noted](https://github.com/Movenanter/Noted)** · <samp>React</samp>
+
+Search a lecture captured on Mentra Live glasses and ask questions about it.
+
+[Walkthrough](https://aveeks-dev.github.io/website/noted/) · [MHacks](https://devpost.com/software/noted-j96sqv)
+
+</td>
+<td width="33%" valign="top">
+
+[![Burrow B+tree lookup highlighting one leaf](media/burrow.svg)](https://aveeks-dev.github.io/burrow/)
+
+**[Burrow](https://github.com/aveeks-dev/burrow)** · <samp>Rust</samp>
+
+Run a SQL query, inspect the pages it reads, then cut power during a write.
+
+[Playground](https://aveeks-dev.github.io/burrow/) · [Notes](https://aveeks-dev.github.io/website/engineering/burrow/)
+
+</td>
+<td width="33%" valign="top">
+
+[![Tandem edits moving between three replicas](media/tandem.svg)](https://tandem-seven-gilt.vercel.app/)
+
+**[Tandem](https://github.com/aveeks-dev/tandem)** · <samp>TypeScript</samp>
+
+Split three editors across a broken network and watch them agree again.
+
+[Simulator](https://tandem-seven-gilt.vercel.app/) · [Notes](https://aveeks-dev.github.io/website/engineering/tandem/)
+
+</td>
+</tr>
+</table>
+
+### A few other problems I’ve worked on
+
+- **Can I get to North Campus in ten minutes?** [Termtrail](https://backpacker-ec1u.vercel.app/) checks travel time between Michigan classes before suggesting a schedule.
+- **Who got the rebound?** [Replay Review](https://aveeks-dev.github.io/website/replay-review/) flags gaps in basketball play-by-play and lets you inspect the evidence for a missing event.
+- **Which pitcher should I pick up?** [Diamond Scout](https://aveeks-dev.github.io/website/diamond-scout/) shows when a change in how you weigh a matchup flips the rankings.
