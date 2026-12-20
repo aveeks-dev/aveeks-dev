@@ -15,5 +15,5 @@ I’m Aveek, a computer science student at the University of Michigan. I build d
 ## Applied projects
 
 - **Termtrail** generates conflict-free schedules for Michigan students and checks travel time between campuses. [Open planner ↗](https://backpacker-ec1u.vercel.app/) · [Source code](https://github.com/aveeks-dev/backpacker)
-- **Diamond Scout** ranks probable MLB starters with a weighted scoring model for fantasy baseball decisions. [Project overview ↗](https://aveeks-dev.github.io/website/#diamondscout) · [Source code](https://github.com/aveeks-dev/diamondscout)
+- **Diamond Scout** ranks probable MLB starters for fantasy baseball decisions. In the demo, change the weights and see which simulated matchups flip. [Open matchup lab ↗](https://aveeks-dev.github.io/website/diamond-scout/) · [Source code](https://github.com/aveeks-dev/diamondscout)
 - **Replay Review** reconstructs basketball possessions from a feed with missing or contradictory events. [Open review tool ↗](https://aveeks-dev.github.io/website/replay-review/) · [Source code](https://github.com/aveeks-dev/replay-review)
