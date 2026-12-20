@@ -1,21 +1,19 @@
-# Hi, I’m Aveek
+[![Aveek Sarkar — Software engineering. Databases, distributed systems, and tools you can try.](media/header.png)](https://aveeks-dev.github.io/website/)
 
-[Portfolio](https://aveeks-dev.github.io/website/) · [Project index](https://aveeks-dev.github.io/website/#projects) · [Shot Signal](https://aveeks-dev.github.io/website/shot-signal/) · [Road Game](https://aveeks-dev.github.io/website/road-game/)
+I’m Aveek, a computer science student at the University of Michigan. I build databases, collaborative software, and tools that make the behavior of those systems visible.
 
-## About me
+[Portfolio ↗](https://aveeks-dev.github.io/website/) · [Engineering notes ↗](https://aveeks-dev.github.io/website/#engineering) · [All projects ↗](https://aveeks-dev.github.io/website/#projects)
 
-inprogress
+## Systems you can try
 
-## Featured projects
+| **Burrow** · Rust / WebAssembly | **Tandem** · TypeScript / CRDT |
+| :--- | :--- |
+| [![Burrow SQL playground with query controls and storage pages](media/burrow.png)](https://aveeks-dev.github.io/burrow/) | [![Tandem simulator showing three editor replicas and network controls](media/tandem.png)](https://tandem-seven-gilt.vercel.app/) |
+| A relational database built around B+trees and a write-ahead log. Run SQL, compare index and scan page reads, or cut power during a commit. | A collaborative text engine with a network you can partition. Edit across three replicas and watch them recover after dropped or reordered messages. |
+| [Open playground ↗](https://aveeks-dev.github.io/burrow/) · [Source code](https://github.com/aveeks-dev/burrow) | [Open simulator ↗](https://tandem-seven-gilt.vercel.app/) · [Source code](https://github.com/aveeks-dev/tandem) |
 
-| Project | What you can explore |
-| --- | --- |
-| [Burrow](https://github.com/aveeks-dev/burrow) | A relational database built in Rust, with B+tree storage and a write-ahead log. In the [WebAssembly demo](https://aveeks-dev.github.io/burrow/), trace SQL page reads or simulate a power loss during a commit. |
-| [Tandem](https://github.com/aveeks-dev/tandem) | A TypeScript CRDT for collaborative text editing. [Partition a simulated network](https://tandem-seven-gilt.vercel.app) and watch three replicas converge when it reconnects. |
-| [Termtrail](https://github.com/aveeks-dev/backpacker) | A University of Michigan course planner that generates conflict-free schedules and exports them to your calendar. [Try the planner](https://backpacker-ec1u.vercel.app). |
-| [Shot Signal](https://github.com/aveeks-dev/shot-signal) | A basketball shot lab with D3 density contours, possession replay, and zone efficiency using simulated data. [Explore the court](https://aveeks-dev.github.io/website/shot-signal/). |
-| [Road Game](https://github.com/aveeks-dev/road-game) | An interactive sports travel planner that compares nearest-neighbor routing with an exact Held–Karp solution. [Plan a trip](https://aveeks-dev.github.io/website/road-game/). |
+## Applied projects
 
-## More projects
-
-[Replay Review](https://aveeks-dev.github.io/website/replay-review/) · [Diamond Scout](https://github.com/aveeks-dev/diamondscout) · [Neural Net from Scratch](https://github.com/aveeks-dev/neural-net-from-scratch) · [SafeReach](https://github.com/aveeks-dev/safereach) · [Bulletly](https://github.com/aveeks-dev/Bulletly) · [Pathfinder](https://github.com/aveeks-dev/pathfinder)
+- **Termtrail** generates conflict-free schedules for Michigan students and checks travel time between campuses. [Open planner ↗](https://backpacker-ec1u.vercel.app/) · [Source code](https://github.com/aveeks-dev/backpacker)
+- **Diamond Scout** ranks probable MLB starters with a weighted scoring model for fantasy baseball decisions. [Project overview ↗](https://aveeks-dev.github.io/website/#diamondscout) · [Source code](https://github.com/aveeks-dev/diamondscout)
+- **Replay Review** reconstructs basketball possessions from a feed with missing or contradictory events. [Open review tool ↗](https://aveeks-dev.github.io/website/replay-review/) · [Source code](https://github.com/aveeks-dev/replay-review)
