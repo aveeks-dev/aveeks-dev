@@ -4,8 +4,6 @@
 
 I study computer science at the **University of Michigan**. I like building small versions of the tools I use every day. Writing a shared editor made me wonder what happens when two people go offline and delete the same word. Now I have a [simulator where you can try it](https://tandem-seven-gilt.vercel.app/).
 
-At **MHacks**, my team turned a pair of smart glasses into a lecture recorder. I worked on the part you use after class, when you remember a phrase but have no idea when the professor said it.
-
 <table>
 <tr>
 <td width="33%" valign="top">
