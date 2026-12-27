@@ -1,45 +1,44 @@
-<p align="center"><samp><a href="https://aveeks-dev.github.io/website/">portfolio</a> / <a href="https://aveeks-dev.github.io/website/#engineering">notes</a> / <a href="https://aveeks-dev.github.io/website/#featured">projects</a></samp></p>
+## Hi, I’m Aveek Sarkar
 
-## Hey, I’m Aveek.
+I study computer science at the **University of Michigan**. I build software you can take apart in the browser. Try cutting the power to my database or sending edits out of order.
 
-I study computer science at the **University of Michigan**. I’m interested in what software does when something goes wrong. Two people delete the same word offline. A database loses power halfway through a write. I built browser demos so you can try both experiments.
+[Portfolio](https://aveeks-dev.github.io/website/) · [Notes](https://aveeks-dev.github.io/website/#engineering) · [More projects](https://aveeks-dev.github.io/website/#projects)
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="26%"><a href="https://tandem-seven-gilt.vercel.app/#orders/custom/3/1-1-1"><img src="media/tandem.svg" alt="Three editors exchanging changes"></a></td>
+<td>
 
-[![Noted audio waveform with a selected segment](media/noted.svg)](https://aveeks-dev.github.io/website/noted/)
+**[Tandem](https://github.com/aveeks-dev/tandem)** · TypeScript
 
-**[Noted](https://github.com/Movenanter/Noted)**<br><samp>React</samp>
+Can everyone agree on the wrong text? I tested a collaborative editor across 1,331 combinations of offline edits.
 
-I built the dashboard for our team’s searchable lecture recordings.
-
-[Tour](https://aveeks-dev.github.io/website/noted/)<br>[MHacks](https://devpost.com/software/noted-j96sqv)
-
-</td>
-<td width="33%" valign="top">
-
-[![Burrow B+tree lookup highlighting one leaf](media/burrow.svg)](https://aveeks-dev.github.io/burrow/)
-
-**[Burrow](https://github.com/aveeks-dev/burrow)**<br><samp>Rust</samp>
-
-Run SQL, inspect B+tree page reads and interrupt a commit.
-
-[Run SQL](https://aveeks-dev.github.io/burrow/)<br>[Notes](https://aveeks-dev.github.io/website/engineering/burrow/)
+[Delete the same letter three times](https://tandem-seven-gilt.vercel.app/#orders/custom/3/1-1-1)
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="26%"><a href="https://aveeks-dev.github.io/burrow/#plug"><img src="media/burrow.svg" alt="A B+tree lookup"></a></td>
+<td>
 
-[![Tandem edits moving between three replicas](media/tandem.svg)](https://tandem-seven-gilt.vercel.app/)
+**[Burrow](https://github.com/aveeks-dev/burrow)** · Rust
 
-**[Tandem](https://github.com/aveeks-dev/tandem)**<br><samp>TypeScript</samp>
+I wrote a SQL database with B+tree storage and a write-ahead log for crash recovery.
 
-Cut the network and watch three copies of a document merge.
+[Cut power during a commit](https://aveeks-dev.github.io/burrow/#plug)
 
-[Try it](https://tandem-seven-gilt.vercel.app/)<br>[Notes](https://aveeks-dev.github.io/website/engineering/tandem/)
+</td>
+</tr>
+<tr>
+<td width="26%"><a href="https://aveeks-dev.github.io/website/noted/#t-86"><img src="media/noted.svg" alt="A selected moment in a lecture"></a></td>
+<td>
+
+**[Noted](https://github.com/Movenanter/Noted)** · React · [MHacks](https://devpost.com/software/noted-j96sqv)
+
+I built the dashboard that lets students search recordings from our team’s smart glasses project.
+
+[Explore a lecture at 01:26](https://aveeks-dev.github.io/website/noted/#t-86)
 
 </td>
 </tr>
 </table>
-
-[More projects](https://aveeks-dev.github.io/website/#projects) · [Engineering notes](https://aveeks-dev.github.io/website/#engineering)
