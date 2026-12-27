@@ -18,14 +18,14 @@ Can everyone agree on the wrong text? I tested a collaborative editor across 1,3
 </td>
 </tr>
 <tr>
-<td width="26%"><a href="https://aveeks-dev.github.io/burrow/#plug"><img src="media/burrow.svg" alt="A B+tree lookup"></a></td>
+<td width="26%"><a href="https://aveeks-dev.github.io/burrow/?cut=3-fresh#plug"><img src="media/burrow.svg" alt="A B+tree lookup"></a></td>
 <td>
 
 **[Burrow](https://github.com/aveeks-dev/burrow)** · Rust
 
-I wrote a SQL database with B+tree storage and a write-ahead log for crash recovery.
+I wrote a SQL database with B+trees and a write-ahead log. See how retrying a transaction after a power cut can duplicate 400 loans.
 
-[Cut power during a commit](https://aveeks-dev.github.io/burrow/#plug)
+[Compare two retries after a crash](https://aveeks-dev.github.io/burrow/?cut=3-fresh#plug)
 
 </td>
 </tr>
