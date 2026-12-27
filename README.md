@@ -1,8 +1,8 @@
 ## Hi, I’m Aveek Sarkar
 
-I study computer science at the **University of Michigan**. I build software you can take apart in the browser. Try cutting the power to my database or sending edits out of order.
+I study computer science at the **University of Michigan**. I’m looking for a **summer 2027 software engineering internship**.
 
-[Portfolio](https://aveeks-dev.github.io/website/) · [Notes](https://aveeks-dev.github.io/website/#engineering) · [More projects](https://aveeks-dev.github.io/website/#projects)
+[Portfolio](https://aveeks-dev.github.io/website/) · [Engineering notes](https://aveeks-dev.github.io/website/#engineering) · [Contact](https://aveeks-dev.github.io/website/#about)
 
 <table>
 <tr>
@@ -11,9 +11,9 @@ I study computer science at the **University of Michigan**. I build software you
 
 **[Tandem](https://github.com/aveeks-dev/tandem)** · TypeScript
 
-Can everyone agree on the wrong text? I tested a collaborative editor across 1,331 combinations of offline edits.
+I tested my collaborative editor across 1,331 combinations of offline edits. What happens when three people delete the same letter?
 
-[Delete the same letter three times](https://tandem-seven-gilt.vercel.app/#orders/custom/3/1-1-1)
+[Replay all six orders](https://tandem-seven-gilt.vercel.app/#orders/custom/3/1-1-1) · [Trace a misplaced deletion](https://aveeks-dev.github.io/website/engineering/tandem/#orders)
 
 </td>
 </tr>
@@ -25,7 +25,7 @@ Can everyone agree on the wrong text? I tested a collaborative editor across 1,3
 
 I wrote a SQL database with B+trees and a write-ahead log. See how retrying a transaction after a power cut can duplicate 400 loans.
 
-[Compare two retries after a crash](https://aveeks-dev.github.io/burrow/?cut=3-fresh#plug)
+[Compare two retries](https://aveeks-dev.github.io/burrow/?cut=3-fresh#plug) · [See when an index loses to a scan](https://aveeks-dev.github.io/website/engineering/burrow/?loan=21196#crossover)
 
 </td>
 </tr>
@@ -35,7 +35,7 @@ I wrote a SQL database with B+trees and a write-ahead log. See how retrying a tr
 
 **[Noted](https://github.com/Movenanter/Noted)** · React · [MHacks](https://devpost.com/software/noted-j96sqv)
 
-I built the dashboard that lets students search recordings from our team’s smart glasses project.
+Our team made lectures recorded with smart glasses searchable. I built a sample lesson with an interactive graph and practice questions.
 
 [Explore a lecture at 01:26](https://aveeks-dev.github.io/website/noted/#t-86)
 
