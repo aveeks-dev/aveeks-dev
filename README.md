@@ -1,8 +1,8 @@
-<p align="center"><samp><a href="https://aveeks-dev.github.io/website/">portfolio</a> / <a href="https://aveeks-dev.github.io/website/#engineering">notes</a> / <a href="https://aveeks-dev.github.io/website/#projects">projects</a></samp></p>
+<p align="center"><samp><a href="https://aveeks-dev.github.io/website/">portfolio</a> / <a href="https://aveeks-dev.github.io/website/#engineering">notes</a> / <a href="https://aveeks-dev.github.io/website/#featured">projects</a></samp></p>
 
 ## Hey, I’m Aveek.
 
-I study computer science at the **University of Michigan**. I like building small versions of the tools I use every day. Writing a shared editor made me wonder what happens when two people go offline and delete the same word. Now I have a [simulator where you can try it](https://tandem-seven-gilt.vercel.app/).
+I study computer science at the **University of Michigan**. I’m interested in what software does when something goes wrong. Two people delete the same word offline. A database loses power halfway through a write. I built browser demos so you can try both experiments.
 
 <table>
 <tr>
@@ -12,7 +12,7 @@ I study computer science at the **University of Michigan**. I like building smal
 
 **[Noted](https://github.com/Movenanter/Noted)**<br><samp>React</samp>
 
-Search lectures from Mentra Live glasses.
+I built the dashboard for our team’s searchable lecture recordings.
 
 [Tour](https://aveeks-dev.github.io/website/noted/)<br>[MHacks](https://devpost.com/software/noted-j96sqv)
 
@@ -23,7 +23,7 @@ Search lectures from Mentra Live glasses.
 
 **[Burrow](https://github.com/aveeks-dev/burrow)**<br><samp>Rust</samp>
 
-Cut power mid-write and see what survives.
+Run SQL, inspect B+tree page reads and interrupt a commit.
 
 [Run SQL](https://aveeks-dev.github.io/burrow/)<br>[Notes](https://aveeks-dev.github.io/website/engineering/burrow/)
 
@@ -34,7 +34,7 @@ Cut power mid-write and see what survives.
 
 **[Tandem](https://github.com/aveeks-dev/tandem)**<br><samp>TypeScript</samp>
 
-Edit offline and merge three copies of a document.
+Cut the network and watch three copies of a document merge.
 
 [Try it](https://tandem-seven-gilt.vercel.app/)<br>[Notes](https://aveeks-dev.github.io/website/engineering/tandem/)
 
@@ -42,8 +42,4 @@ Edit offline and merge three copies of a document.
 </tr>
 </table>
 
-### A few other problems I’ve worked on
-
-- **Can I get to North Campus in ten minutes?** [Termtrail](https://backpacker-ec1u.vercel.app/) checks travel time between Michigan classes before suggesting a schedule.
-- **Who got the rebound?** [Replay Review](https://aveeks-dev.github.io/website/replay-review/) flags gaps in basketball play-by-play and lets you inspect the evidence for a missing event.
-- **Which pitcher should I pick up?** [Diamond Scout](https://aveeks-dev.github.io/website/diamond-scout/) shows when a change in how you weigh a matchup flips the rankings.
+[More projects](https://aveeks-dev.github.io/website/#projects) · [Engineering notes](https://aveeks-dev.github.io/website/#engineering)
