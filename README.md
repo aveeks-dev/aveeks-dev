@@ -1,6 +1,6 @@
 ## Hi, I’m Aveek Sarkar
 
-I study computer science at the **University of Michigan**. I’m looking for a **summer 2027 software engineering internship**.
+I study computer science at the **University of Michigan**. 
 
 [Portfolio](https://aveeks-dev.github.io/website/) · [Engineering notes](https://aveeks-dev.github.io/website/#engineering) · [Contact](https://aveeks-dev.github.io/website/#about)
 
